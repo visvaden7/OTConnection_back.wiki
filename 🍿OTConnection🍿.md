@@ -1,4 +1,4 @@
-Welcome to the project_fandom_back wiki!
+Welcome to the OTConnection_back wiki!
 
 ### **📩 GIT Commit 규칙**
    - 제목에는 마침표(`.`)를 포함하지 않도록 합니다.
