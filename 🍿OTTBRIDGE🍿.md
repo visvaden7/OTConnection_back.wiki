@@ -76,7 +76,6 @@ gitFlow 변형방식으로 hotfix, realease 브랜치를 제외하여 개발한�
 **2. 로컬 환경에 레포지토리 클론**
 
 ```bash
-bash코드 복사
 # 레포지토리 클론
 git clone https://github.com/visvaden7/project_fandom_back.git
 cd project_fandom_back
@@ -88,7 +87,6 @@ cd project_fandom_back
 - 클론한 레포지토리 안에서 위에서 설명한 폴더 구조를 설정하고, 초기 커밋을 진행한다.
 
 ```bash
-bash코드 복사
 
 # 라이브러리 설치
 npm i
