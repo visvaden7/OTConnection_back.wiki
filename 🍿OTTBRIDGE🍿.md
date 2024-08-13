@@ -93,10 +93,10 @@ bash코드 복사
 # 라이브러리 설치
 npm i
 
-# 초기 커밋
-git add .
-git commit -m "Initial project setup with BE"
-git push origin main
+//# 초기 커밋
+//git add .
+//git commit -m "Initial project setup with BE"
+//git push origin main
 
 ```
 
