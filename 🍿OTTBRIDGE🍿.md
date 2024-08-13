@@ -63,7 +63,7 @@ gitFlow 변형방식으로 hotfix, realease 브랜치를 제외하여 개발한�
 
 ----
 
-### GitHub Process
+### 🧬GitHub Process
 
 **1. GitHub Repository 생성**
 
@@ -107,7 +107,7 @@ git push origin main
   예를 들어, 새로운 기능 추가 시 `feature/positive-word-suggestion` 같은 브랜치를 만들어 작업할 수 있다.
 - **Pull Request(PR)**: 작업이 완료되면 GitHub에서 PR을 생성해 리뷰를 요청하고, 다른 팀원의 검토를 받은 후 main 브랜치에 병합한다.
 
-5. **이슈 및 프로젝트 관리**
+**5. 이슈 및 프로젝트 관리**
 
 - **GitHub Issues**: 기능 추가, 버그 수정 등의 작업을 관리하기 위해 GitHub Issues를 사용한다. 각 이슈는 브랜치와 연결되어 추적할 수 있다.
 - **GitHub Projects**: 칸반 보드 스타일로 프로젝트를 관리할 수 있다. 작업 상태를 쉽게 확인할 수 있고, 팀원 간 협업이 더 효율적으로 이루어진다.
