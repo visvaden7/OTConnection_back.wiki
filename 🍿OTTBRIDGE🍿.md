@@ -71,7 +71,7 @@ gitFlow 변형방식으로 hotfix, realease 브랜치를 제외하여 개발한�
     - [[GitHub]](https://github.com/)에서 새로운 레포지토리를 생성한다.
     - 레포지토리 이름은 프로젝트와 관련된 이름을 사용하고, private 또는 public으로 설정한다.
 2. **초기 설정**:
-    - `README.md`, `.gitignore`, `LICENSE` 파일을 추가한다. `.gitignore`는 Node.js 템플릿을 선택해 FE와 BE의 공통 파일을 무시할 수 있도록 한다.
+    - `README.md`, `.gitignore`, `LICENSE` 파일을 추가한다.
 
 **2. 로컬 환경에 레포지토리 클론**
 
@@ -90,6 +90,7 @@ cd project_fandom_back
 ```bash
 bash코드 복사
 
+# 라이브러리 설치
 npm i
 
 # 초기 커밋
@@ -102,7 +103,8 @@ git push origin main
 **4. 브랜치 전략 및 협업**
 
 - **Main 브랜치 보호**: GitHub에서 main 브랜치를 보호하여, PR(Pull Request)을 통해서만 main 브랜치에 병합할 수 있도록 설정한다.
-- **기능 브랜치**: 각 팀원은 자신의 기능별 브랜치에서 작업을 진행한다. 예를 들어, 새로운 기능 추가 시 `feature/positive-word-suggestion` 같은 브랜치를 만들어 작업할 수 있다.
+- **기능 브랜치**: 각 팀원은 자신의 기능별 브랜치에서 작업을 진행한다.   
+  예를 들어, 새로운 기능 추가 시 `feature/positive-word-suggestion` 같은 브랜치를 만들어 작업할 수 있다.
 - **Pull Request(PR)**: 작업이 완료되면 GitHub에서 PR을 생성해 리뷰를 요청하고, 다른 팀원의 검토를 받은 후 main 브랜치에 병합한다.
 
 5. **이슈 및 프로젝트 관리**
