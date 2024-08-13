@@ -40,7 +40,7 @@ Welcome to the project_fandom_back wiki!
   - 빌드 작업, 패키지 관리, 설정 파일 변경 등 다른 유형에 해당하지 않는 작업에 사용합니다.
   - 예: `chore: 패키지 버전 업데이트(package.json 변경)`
 
-#### 예시 커밋 메시지
+예시 커밋 메시지
 
 ```plaintext
 feat: 사용자 로그인 기능 추가
