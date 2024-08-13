@@ -1,6 +1,6 @@
 Welcome to the project_fandom_back wiki!
 
-### 📩 GIT Commit 규칙
+### **📩 GIT Commit 규칙**
    - 제목에는 마침표(`.`)를 포함하지 않도록 합니다.
    - 제목은 명령형(예: "Add", "Fix", "Update")으로 작성합니다. 이는 커밋이 무엇을 "했는지"보다 "무엇을 할 것인지"를 나타내기 위함입니다.
    - 본문에서는 변경 이유, 무엇이 변경되었는지, 변경 사항이 무엇을 해결하는지 등을 자세히 설명합니다.
@@ -55,10 +55,83 @@ JWT를 사용하여 인증 토큰을 발급합니다.
 
 gitFlow 변형방식으로 hotfix, realease 브랜치를 제외하여 개발한다.
 1. main 브랜치에서 dev 브랜치를 생성한다.
-2. 개발하려는 기능이 있다면 dev 브랜치에서 feature브랜치를 생성한다.    
-   - exfeature/로그인 기능
+2. 개발하려는 기능이 있다면 dev 브랜치에서 feature브랜치를 생성한다. 
+   -ex : git checkout -b feature/positive-word-suggestion   
+
 3. 개발완료된 기능은 dev 브랜치로 머지한다.
 4. 스크럼미팅에서 협의 후, main 브랜치로 머지한다.
 
 ----
+
+### GitHub Process
+
+**1. GitHub Repository 생성**
+
+1. GitHub에서 새로운 레포지토리 생성
+    - [[GitHub]](https://github.com/)에서 새로운 레포지토리를 생성한다.
+    - 레포지토리 이름은 프로젝트와 관련된 이름을 사용하고, private 또는 public으로 설정한다.
+2. **초기 설정**:
+    - `README.md`, `.gitignore`, `LICENSE` 파일을 추가한다. `.gitignore`는 Node.js 템플릿을 선택해 FE와 BE의 공통 파일을 무시할 수 있도록 한다.
+
+**2. 로컬 환경에 레포지토리 클론**
+
+```bash
+bash코드 복사
+# 레포지토리 클론
+git clone https://github.com/visvaden7/project_fandom_back.git
+cd project_fandom_back
+
+```
+
+**3. 폴더 구조 설정 및 커밋**
+
+- 클론한 레포지토리 안에서 위에서 설명한 폴더 구조를 설정하고, 초기 커밋을 진행한다.
+
+```bash
+bash코드 복사
+
+npm i
+
+# 초기 커밋
+git add .
+git commit -m "Initial project setup with BE"
+git push origin main
+
+```
+
+**4. 브랜치 전략 및 협업**
+
+- **Main 브랜치 보호**: GitHub에서 main 브랜치를 보호하여, PR(Pull Request)을 통해서만 main 브랜치에 병합할 수 있도록 설정한다.
+- **기능 브랜치**: 각 팀원은 자신의 기능별 브랜치에서 작업을 진행한다. 예를 들어, 새로운 기능 추가 시 `feature/positive-word-suggestion` 같은 브랜치를 만들어 작업할 수 있다.
+- **Pull Request(PR)**: 작업이 완료되면 GitHub에서 PR을 생성해 리뷰를 요청하고, 다른 팀원의 검토를 받은 후 main 브랜치에 병합한다.
+
+5. **이슈 및 프로젝트 관리**
+
+- **GitHub Issues**: 기능 추가, 버그 수정 등의 작업을 관리하기 위해 GitHub Issues를 사용한다. 각 이슈는 브랜치와 연결되어 추적할 수 있다.
+- **GitHub Projects**: 칸반 보드 스타일로 프로젝트를 관리할 수 있다. 작업 상태를 쉽게 확인할 수 있고, 팀원 간 협업이 더 효율적으로 이루어진다.
+
+[//]: # (### 3. **CI/CD 및 자동화 &#40;옵션&#41;**)
+
+[//]: # ()
+[//]: # (## 6. **CI/CD 및 자동화 &#40;옵션&#41;**)
+
+[//]: # ()
+[//]: # (- **GitHub Actions**: CI/CD 파이프라인을 설정하여 코드를 자동으로 빌드하고 테스트할 수 있다. 예를 들어, PR 생성 시 자동으로 테스트가 실행되도록 설정할 수 있다.)
+
+[//]: # ()
+[//]: # (## 7. 팀원 추가 및 권한 관리)
+
+[//]: # ()
+[//]: # (- **팀원 초대**: 레포지토리 설정에서 팀원을 초대해 협업할 수 있도록 권한을 부여한다.)
+
+[//]: # (- **권한 관리**: 필요한 경우 팀원별로 권한을 조정하여 레포지토리 접근을 제한할 수 있다.)
+
+[//]: # ()
+[//]: # (  이 구조를 통해 프론트엔드와 백엔드를 함께 관리하고, GitHub에서 효율적으로 협업할 수 있다.)
+
+[//]: # ()
+
+
+
+
 
